@@ -12,7 +12,7 @@ import nodejsLogo from "./assets/tech_logo/nodejs.png";
 import expressLogo from "./assets/tech_logo/express.png";
 import mongodbLogo from "./assets/tech_logo/mongodb.png";
 import firebaseLogo from "./assets/tech_logo/firebase.png";
-import cloudinaryLogo from "./assets/tech_logo/cloudinary.png";
+import cloudinaryLogo from "./assets/tech_logo/cloudnery.jpg";
 
 import javaLogo from "./assets/tech_logo/java.png";
 import cLogo from "./assets/tech_logo/c.png";
@@ -23,23 +23,22 @@ import gitLogo from "./assets/tech_logo/git.png";
 import githubLogo from "./assets/tech_logo/github.png";
 import vscodeLogo from "./assets/tech_logo/vscode.png";
 import postmanLogo from "./assets/tech_logo/postman.png";
-import thunderLogo from "./assets/tech_logo/thunderclient.png";
-import compassLogo from "./assets/tech_logo/mongodb_compass.png";
+import thunderLogo from "./assets/tech_logo/thunder.png";
 import vercelLogo from "./assets/tech_logo/vercel.png";
-import cursorLogo from "./assets/tech_logo/cursor.png";
+import cursorLogo from "./assets/tech_logo/cursor.webp";
 
 // ===============================
 // ML / AI LOGOS
 // ===============================
-import mlLogo from "./assets/tech_logo/ml.png";
-import dlLogo from "./assets/tech_logo/deeplearning.png";
-import cnnLogo from "./assets/tech_logo/cnn.png";
-import transferLogo from "./assets/tech_logo/transferlearning.png";
-import dataAugLogo from "./assets/tech_logo/dataaugmentation.png";
-import deployLogo from "./assets/tech_logo/deployment.png";
-import sklearnLogo from "./assets/tech_logo/sklearn.png";
-import pandasLogo from "./assets/tech_logo/pandas.png";
-import opencvLogo from "./assets/tech_logo/opencv.png";
+// import mlLogo from "./assets/tech_logo/ml.png";
+// import dlLogo from "./assets/tech_logo/deeplearning.png";
+// import cnnLogo from "./assets/tech_logo/cnn.png";
+// import transferLogo from "./assets/tech_logo/transferlearning.png";
+// import dataAugLogo from "./assets/tech_logo/dataaugmentation.png";
+// import deployLogo from "./assets/tech_logo/deployment.png";
+// import sklearnLogo from "./assets/tech_logo/sklearn.png";
+// import pandasLogo from "./assets/tech_logo/pandas.png";
+// import opencvLogo from "./assets/tech_logo/opencv.png";
 
 // ===============================
 // EDUCATION LOGOS
@@ -90,20 +89,20 @@ export const SkillsInfo = [
       { name: "JavaScript", logo: javascriptLogo },
     ],
   },
-  {
-    title: "ML / AI & Data Science",
-    skills: [
-      { name: "Machine Learning", logo: mlLogo },
-      { name: "Deep Learning", logo: dlLogo },
-      { name: "Convolutional Neural Networks (CNN)", logo: cnnLogo },
-      { name: "Transfer Learning", logo: transferLogo },
-      { name: "Data Augmentation", logo: dataAugLogo },
-      { name: "Model Deployment", logo: deployLogo },
-      { name: "Scikit-Learn", logo: sklearnLogo },
-      { name: "Pandas", logo: pandasLogo },
-      { name: "OpenCV", logo: opencvLogo },
-    ],
-  },
+  // {
+  //   title: "ML / AI & Data Science",
+  //   skills: [
+  //     { name: "Machine Learning"},
+  //     { name: "Deep Learning"},
+  //     { name: "Convolutional Neural Networks (CNN)" },
+  //     { name: "Transfer Learning"},
+  //     { name: "Data Augmentation" },
+  //     { name: "Model Deployment" },
+  //     { name: "Scikit-Learn" },
+  //     { name: "Pandas"},
+  //     { name: "OpenCV" },
+  //   ],
+  // },
   {
     title: "Tools",
     skills: [
@@ -112,7 +111,7 @@ export const SkillsInfo = [
       { name: "VS Code", logo: vscodeLogo },
       { name: "Postman", logo: postmanLogo },
       { name: "Thunder Client", logo: thunderLogo },
-      { name: "MongoDB Compass", logo: compassLogo },
+      { name: "MongoDB Compass",logo: mongodbLogo },
       { name: "Vercel", logo: vercelLogo },
       { name: "Cursor AI", logo: cursorLogo },
     ],
