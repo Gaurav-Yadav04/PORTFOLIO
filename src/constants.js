@@ -52,7 +52,7 @@ import schoolLogo from "./assets/education_logo/school.jpg";
 import stylehubLogo from "./assets/work_logo/stylehub.png";
 import aiGenLogo from "./assets/work_logo/aigen.png";
 import spamLogo from "./assets/work_logo/spam.png";
-import breedLogo from "./assets/work_logo/breedAi.png";
+import breedLogo from "./assets/work_logo/breedai.png";
 
 // ======================================================
 // SKILLS
